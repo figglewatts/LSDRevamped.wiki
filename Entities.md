@@ -133,7 +133,8 @@
 * Translatable, Rotatable
 * Properties:
     * "Name" (Text), the unique name for this spawn point
-* Spawnflags: None
+* Spawnflags:
+    * "!Exclude from start spawns", if enabled this spawn will not be used when spawning the player at a random spawnpoint
 
 ### `target`
 * Translatable, Rotatable
