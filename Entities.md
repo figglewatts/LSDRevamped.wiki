@@ -134,7 +134,7 @@
 * Properties:
     * "Name" (Text), the unique name for this spawn point
 * Spawnflags:
-    * "!Exclude from start spawns", if enabled this spawn will not be used when spawning the player at a random spawnpoint, this is used to make sure players don't spawn inside tunnels
+    * "!Exclude from start spawns" _**[DEPRECATED]**_, if enabled this spawn will not be used when spawning the player at a random spawnpoint, this is used to make sure players don't spawn inside tunnels
     * "!Force spawn if day one", if you want to make a player spawn in a specific start location (like in Bright Moon Cottage on day 1) then use this
 
 ### `target`
