@@ -153,6 +153,7 @@
     * "Force fade color", used to implement tunnels, they force the fade color to black
     * "Link to specific level"
     * "Force spawn point", used for tunnels, force the spawn point to the one inside the tunnel in the linked level
+    * "Play link sound", should we play the link sound effect when we hit this trigger?
 
 ### `trigger_sequence`
 * Translatable, Scalable
