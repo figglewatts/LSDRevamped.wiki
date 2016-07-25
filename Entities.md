@@ -174,7 +174,6 @@
     * "Target name" (Text), the name of the `target` entity to teleport to
     * "Fade color" (ColorPicker), the color to fade with (if enabled)
     * "Fade in time" (Text), the time it takes in seconds to fade in (if enabled)
-    * "Fade hold time" (Text), the time in seconds to hold the fade for (if enabled)
     * "Fade out time" (Text), the time in seconds it takes to fade out (if enabled)
 * Spawnflags:
     * "!Fade on teleport"
