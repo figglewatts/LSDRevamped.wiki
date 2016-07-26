@@ -115,6 +115,7 @@
     * "Fade color" (ColorPicker), the color to fade with (if forced)
     * "Audio clip" (FileBrowse), the audio clip for this model to play (if enabled)
     * "Loop delay" (Text), the time to wait between loops of the audio clip (if enabled)
+    * "Min distance" (Text), how far the audio can be heard (if enabled)
 * Spawnflags:
     * "!Force fade color"
     * "!Link to specific level"
