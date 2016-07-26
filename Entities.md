@@ -30,6 +30,7 @@
     * "Sequence name" (Text)
     * "Sequence position" (Text)
     * "Target name" (Text), the `target` entity to move to
+    * "Move speed" (Text), the speed at which to move at
 * Spawnflags:
     * "Face movement direction"
 
