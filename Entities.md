@@ -116,12 +116,14 @@
     * "Audio clip" (FileBrowse), the audio clip for this model to play (if enabled)
     * "Loop delay" (Text), the time to wait between loops of the audio clip (if enabled)
     * "Min distance" (Text), how far the audio can be heard (if enabled)
+    * "Sequence name" (Text), the name of the `action_sequence` entity this model follows (if enabled)
 * Spawnflags:
     * "!Force fade color"
     * "!Link to specific level"
     * "Disable linking"
     * "Is solid?", if enabled, this object is a solid object, and the player collides with it
     * "!Play audio"
+    * "!Has action sequence"
 
 ### `music_controller`
 * Translatable
