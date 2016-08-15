@@ -17,3 +17,8 @@ Loads the given level and optionally switches to the given journal name. Journal
 Usage: `textureset 1|2|3|4`
 
 Switches the current texture set to 1, 2, 3, or 4.
+
+### `enddream`
+Usage: `enddream`
+
+Ends the current dream. Saves progress. It's the same as when the dream timer runs down.
