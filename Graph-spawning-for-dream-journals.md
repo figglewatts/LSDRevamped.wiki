@@ -12,6 +12,8 @@ Here is a template to get started. Every section of the graph is a distinct colo
 
 ## Other info
 
-If you want random spawning, just don't make a PNG file and the game will default to random spawning.
+- Make sure you save the PNG as a 32 bit PNG.
 
-On the first day the game will by default spawn in the first level in the directory, at the forced spawn point.
+- If you want random spawning, just don't make a PNG file and the game will default to random spawning.
+
+- On the first day the game will by default spawn in the first level in the directory, at the forced spawn point.
