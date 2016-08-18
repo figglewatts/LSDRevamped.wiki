@@ -87,6 +87,7 @@
     * "Happiness" (Text), how much this dream will affect the dream graph's happy axis (can be negative)
     * "Sun color" (ColorPicker), color of the sun
     * "Fog color" (ColorPicker), color of fog (if forced)
+    * "Cloud color" (ColorPicker), color of clouds (if forced)
     * "Sky color" (ColorPicker), color of the sky (if forced)
 * Spawnflags:
     * "!Spawn grey man"
@@ -95,6 +96,9 @@
     * "Music enabled"
     * "Use sun"
     * "Use clouds"
+    * "Use sunburst"
+    * "!Force cloud color"
+    * "Use sky gradient"
 
 ### `!map`
 * Translatable, Rotatable, Scalable
