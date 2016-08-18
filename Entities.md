@@ -99,6 +99,7 @@
     * "Use sunburst"
     * "!Force cloud color"
     * "Use sky gradient"
+    * "!Force sun color"
 
 ### `!map`
 * Translatable, Rotatable, Scalable
