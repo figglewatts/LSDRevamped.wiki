@@ -93,7 +93,7 @@
     * "!Spawn grey man"
     * "!Force sky color"
     * "!Force fog color"
-    * "Music enabled"
+    * "Music enabled" (**DEPRECATED**, whether music is enabled or not is simply determined by the presence of a `music_controller` entity
     * "Use sun"
     * "Use clouds"
     * "Use sunburst"
