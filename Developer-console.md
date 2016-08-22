@@ -22,3 +22,8 @@ Switches the current texture set to 1, 2, 3, or 4.
 Usage: `enddream`
 
 Ends the current dream. Saves progress. It's the same as when the dream timer runs down.
+
+### `greyman`
+Usage: `greyman`
+
+Spawns the grey man in front of the player.
