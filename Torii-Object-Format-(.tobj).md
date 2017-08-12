@@ -62,7 +62,7 @@ struct QUATERNION
     float X;
     float Y;
     float Z;
-    floaw W;
+    float W;
 }
 
 struct VEC3
