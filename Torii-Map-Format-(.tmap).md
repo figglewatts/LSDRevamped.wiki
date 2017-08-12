@@ -17,6 +17,14 @@ Values are enclosed in braces, e.g. (string) {"Hello"} represents a string with 
 
 ## Structures used in file
 
+```
+struct TMAP
+{
+    TMAPHEADER Header;
+    TMAPCONTENT Content;
+}
+```
+
 * `struct TMAP`
     * `Header (TMAPHEADER)`
     * `Content (TMAPCONTENT)`
