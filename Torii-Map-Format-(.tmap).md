@@ -23,33 +23,51 @@ struct TMAP
     TMAPHEADER Header;
     TMAPCONTENT Content;
 }
-```
 
-* `struct TMAP`
-    * `Header (TMAPHEADER)`
-    * `Content (TMAPCONTENT)`
-* `struct TMAPHEADER`
-    * `Signature (char[]) { 'T', 'O', 'R', 'I', 'I', 'M', 'A', 'P' }`
-    * `Version (Int32) {0x1}`
-    * `Name (string)`
-    * `Author (string)`
-    * `PreviewSize (Int32) // length in bytes of the preview picture`
-    * `Preview (byte[PreviewSize]) // a PNG image that is the level preview picture`
-* `struct ENTITY`
-    * `Classname (string) // the type of entity this is`
-    * `Position (VEC3)`
-    * `Rotation (AXISANGLE)`
-    * `Scale (VEC3)`
-    * `NumberOfProperties (Int32)`
-    * `Properties (PROPERTY[NumberOfProperties]) // simple k-v pairs that define data about an entity`
-    * `Spawnflags (UInt32) // a set of flags that change entity properties`
-* `struct PROPERTY`
-    * `Name (string)`
-    * `Value (string)`
-* `struct AXISANGLE // https://en.wikipedia.org/wiki/Axis–angle_representation`
-    * `Axis (VEC3)`
-    * `Angle (float)`
-* `struct VEC3 // 3-dimensional vector`
-    * `X (float)`
-    * `Y (float)`
-    * `Z (float)`
+struct TMAPHEADER
+{
+    // this is the magic number
+    char[] Signature = { 'T', 'O', 'R', 'I', 'I', 'M', 'A', 'P' };
+    int Version = 0x1;
+    string Name;
+    string Author;
+    int PreviewSize; // size in bytes of preview image
+    byte[PreviewSize] Preview; // PNG preview image
+}
+
+struct TMAPCONTENT
+{
+    ENTITY[] Entities;
+}
+
+struct ENTITY
+{
+    string Classname; // entity type
+    VEC3 Position;
+    AXISANGLE Rotation;
+    VEC3 Scale;
+    int NumberOfProperties;
+    PROPERTY[NumberOfProperties] Properties; // k-v pairs that contain entity config
+    uint Spawnflags; // entity spawn settings
+}
+
+struct PROPERTY
+{
+    string Name;
+    string Value;
+}
+
+// used to define a rotation
+struct AXISANGLE
+{
+    VEC3 Axis;
+    float Angle;
+}
+
+struct VEC3
+{
+    float X;
+    float Y;
+    float Z;
+}
+```
