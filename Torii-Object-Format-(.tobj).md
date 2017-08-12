@@ -17,9 +17,6 @@ Values are enclosed in braces, e.g. (string) {"Hello"} represents a string with 
 ## Structures used in file
 
 ```C#
-* `Signature (char[]) {"TORIIOBJ"}`
-        * `Version (Int32) {0x1}`
-
 struct TOBJHEADER
 {
     char[] Signature = "TORIIOBJ"; // magic number
