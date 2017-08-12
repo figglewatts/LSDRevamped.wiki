@@ -9,7 +9,8 @@ Textures have a number of constraints, they are as follows:
     * The character 'A', 'B', 'C', or 'D' at the start of the texture name, depending on texture set
     * The character '[' at the end of the texture name
     * Note that when referencing textures that have variants in Torii, it is best practice to reference the A texture
-        * For example, if you had a model called `Face.tobj` that used the textures `AFace[.png`, `BFace[.png`, `CFace.png` and `DFace.png`, you would use the texture `AFace[.png` for the model
+        * For example, if you had a model called `Face.tobj` that used the textures `AFace[.png`, `BFace[.png`, `CFace[.png` and `DFace[.png`, you would use the texture `AFace[.png` for the model
+    * Also note that for transparent textures in texture sets, the syntax `TextureName[{.png` is perfectly acceptable, i.e. the modifiers stack, but they are also included in the 16 character name limit.
 
 ## Examples of texture names
 
