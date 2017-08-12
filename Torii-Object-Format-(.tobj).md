@@ -1,12 +1,3 @@
-## Key
-
-What follows is a hierarchy of elements that comprise a .tobj file.
-
-Types are enclosed in brackets, e.g. (Int32) represents a 32-bit integer.
-
-Values are enclosed in braces, e.g. (string) {"Hello"} represents a string with a value of "Hello".
-
-
 ## File Structure
 
 * .tobj
