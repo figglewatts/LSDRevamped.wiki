@@ -17,7 +17,7 @@ Values are enclosed in braces, e.g. (string) {"Hello"} represents a string with 
 
 ## Structures used in file
 
-```
+```C#
 struct TMAP
 {
     TMAPHEADER Header;
