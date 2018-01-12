@@ -74,3 +74,44 @@ struct LBDTile
 ```
 
 ### `MML` file
+```C
+struct MMLFile
+{
+    uint32_t ID; // always 0x4D4D4C20, "MML "
+    uint32_t NumberOfMOMs;
+    uint32_t MOMOffsets[NumberOfMOMs]; // offsets to MOMs from top of MML
+    MOMFile MOMs[NumberOfMOMs];
+};
+```
+
+### `MOM` file
+```C
+struct MOMFile
+{
+    uint32_t ID; // always 0x4D4F4D20, "MOM "
+    uint32_t MOMLength; // length of the file in bytes
+    uint32_t TMDOffset; // offset to TMD from top of MOM
+    MOSFile MOS;
+};
+```
+
+### `MOS` file
+This is getting out of hand...
+```C
+struct MOSFile
+{
+    uint32_t ID; // always 0x4D4F5320, "MOS "
+    uint32_t NumberOfTODs; // number of TOD animation files
+    uint32_t TODOffsets[NumberOfTODs]; // offsets to TOD files (from top of MOS)
+    TODFile TODs[NumberOfTODs];
+};
+```
+
+### `TOD` file
+I wish I were joking...
+```C
+struct TODFile
+{
+    
+};
+```
