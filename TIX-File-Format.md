@@ -36,4 +36,4 @@ struct TIXChunk
     TIM TIMs[NumberOfTIMs];
 };
 ```
-The `TIM` file format is well documented, so loading it is left as an exercise to the reader.
+The `TIM` file format is well documented, so loading it will not be described here.
