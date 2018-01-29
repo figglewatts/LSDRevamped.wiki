@@ -45,7 +45,7 @@ struct LBDHeader
     uint16_t HasMML; // 1 if this LBD has an MML file, 0 otherwise
     uint32_t AddressOffset; // always 0x18, this gets added to some other memory offsets (not sure why)
     uint32_t TilesTMDOffset; // the offset to the tiles TMD (note: the actual offset is TilesTMDOffset + AddressOffset)
-    uint32_t TiledTMDLength; // the length of the tiles TMD in bytes
+    uint32_t TilesTMDLength; // the length of the tiles TMD in bytes
     // the offset to the MML file (note: this one doesn't use AddressOffset, 
     // also note: if MML file not present then this points out of bounds)
     uint32_t MMLOffset; 
