@@ -28,7 +28,7 @@ Here is the layout of an `LBD` file:
 struct LBDFile
 {
     LBDHeader Header;
-    LBDTile Tiles[Header.TileWidth * Header.TileHeight];
+    LBDTile TileLayout[Header.TileWidth * Header.TileHeight];
     LBDTile ExtraTiles[Header.NumberOfExtraTiles];
     TMDFile Tiles;
     MMLFile MML;
