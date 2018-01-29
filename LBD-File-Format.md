@@ -92,6 +92,7 @@ struct MOMFile
     uint32_t MOMLength; // length of the file in bytes
     uint32_t TMDOffset; // offset to TMD from top of MOM
     MOSFile MOS;
+    TMDFile TMD;
 };
 ```
 
