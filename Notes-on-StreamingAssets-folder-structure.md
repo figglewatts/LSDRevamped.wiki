@@ -1,0 +1,52 @@
+- Folder structure
+    - StreamingAssets
+        - Journals
+            - `<journal JSON files>`
+        - Original
+            - `<original data>`
+        - Dreams
+            - dreams are folders with json files and TMAPs
+        - Models
+            - `<OBJ files>`
+        - Music
+            - `<OGG files>`
+        - SFX
+            - `<OGG files>`
+        - Textures
+            - `<PNG files>`
+        - Materials
+            - `<JSON data files>`
+
+- JSON dream data file
+    ```json
+    {
+        "name": "",                 | dream name
+        "author": "",               | dream author
+        "type": "LEGACY/REVAMPED",  | load LBDs or TMAP
+        "upperness": 0,             | graph modification
+        "dynamicness": 0,           | graph modification
+        "level": "cdi/m00",         | path to LBDs or TMAP
+        "greyman": false,           | does it have greyman
+    }
+    ```
+
+- Material JSON data file
+    ```json
+    {
+        "name": "",                 | material name
+        "textures": [ "", "" ...],  | textures to use (multiple for sets)
+        "transparency": false,      | is this material transparent?
+    }
+    ```
+
+- Journal JSON data file
+    ```json
+    {
+        "name": "",                 | journal name
+        "author": "",               | journal author
+        "linkableDreams": [ "" ],   | array of dreams you can get to by linking
+        "firstDream": [ "" ],       | dream to start on, if empty then random, if multiple then random from list
+        "firstSpawn": "",           | if present force first spawn to this (only in TMAP dreams)
+        "graphMapTexture": "",      | path in textures/ to graph spawn texture
+    }
+    ```
