@@ -18,7 +18,7 @@
             - `<JSON data files>`
 
 - JSON dream data file
-    ```json
+    ```
     {
         "name": "",                 | dream name
         "author": "",               | dream author
@@ -31,7 +31,7 @@
     ```
 
 - Material JSON data file
-    ```json
+    ```
     {
         "name": "",                 | material name
         "textures": [ "", "" ...],  | textures to use (multiple for sets)
@@ -40,7 +40,7 @@
     ```
 
 - Journal JSON data file
-    ```json
+    ```
     {
         "name": "",                 | journal name
         "author": "",               | journal author
