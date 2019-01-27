@@ -40,7 +40,10 @@
     "sun": true,
     "sunColor": [1, 0, 0],
     "sunBurst": true,
-    "sunBurstColor": [1, 0, 0]
+    "sunBurstColor": [1, 0, 0],
+    "clouds": true,
+    "cloudsCount": 4,
+    "cloudsMove": false
 }
 ```
 
