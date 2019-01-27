@@ -20,13 +20,14 @@
 - JSON dream data file
     ```
     {
-        "name": "",                 | dream name
-        "author": "",               | dream author
-        "type": "LEGACY/REVAMPED",  | load LBDs or TMAP
-        "upperness": 0,             | graph modification
-        "dynamicness": 0,           | graph modification
-        "level": "cdi/m00",         | path to LBDs or TMAP
-        "greyman": false,           | does it have greyman
+        "name": "",                              | dream name
+        "author": "",                            | dream author
+        "type": "LEGACY/REVAMPED",               | load LBDs or TMAP
+        "upperness": 0,                          | graph modification
+        "dynamicness": 0,                        | graph modification
+        "level": "cdi/m00",                      | path to LBDs or TMAP
+        "greyman": false,                        | does it have greyman
+        "classicTileMode": "VERTICAL/HORIZONTAL" | how to tile LBDs
     }
     ```
 
