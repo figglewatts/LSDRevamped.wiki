@@ -32,7 +32,7 @@
     }
     ```
 
--Dream environment object
+- Dream environment object
 ```
 {
     "fog": [1, 1, 1],
