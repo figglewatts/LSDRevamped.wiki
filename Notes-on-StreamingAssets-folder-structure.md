@@ -27,9 +27,22 @@
         "dynamicness": 0,                        | graph modification
         "level": "cdi/m00",                      | path to LBDs or TMAP
         "greyman": false,                        | does it have greyman
-        "classicTileMode": "VERTICAL/HORIZONTAL" | how to tile LBDs
+        "environments": [Dream environment obj], | Dream environment objects
+        "classicTileMode": "VERTICAL/HORIZONTAL",| how to tile LBDs
     }
     ```
+
+-Dream environment object
+```
+{
+    "fog": [1, 1, 1],
+    "sky": [0, 0, 1],
+    "sun": true,
+    "sunColor": [1, 0, 0],
+    "sunBurst": true,
+    "sunBurstColor": [1, 0, 0]
+}
+```
 
 - Material JSON data file
     ```
