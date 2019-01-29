@@ -52,6 +52,7 @@
     {
         "name": "",                 | material name
         "shader": "",               | shader name
+        "tag": "",                  | material tag, used for swapping shaders at runtime
         "textures": [ "", "" ...],  | textures to use (multiple for sets)
     }
     ```
