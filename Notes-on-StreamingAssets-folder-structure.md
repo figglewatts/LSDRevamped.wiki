@@ -53,7 +53,6 @@
         "name": "",                 | material name
         "shader": "",               | shader name
         "textures": [ "", "" ...],  | textures to use (multiple for sets)
-        "transparency": false,      | is this material transparent?
     }
     ```
 
