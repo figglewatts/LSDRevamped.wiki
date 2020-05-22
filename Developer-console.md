@@ -29,3 +29,14 @@
 
 - `DreamSystem.LoadDream (string dreamPath)`
   - Loads a given dream. The path to the dream is relative to the `levels` folder in `StreamingAssets`.
+
+- `DreamSystem.PlaySong (string songPath)`
+  - Plays a given song. The path to the song is relative to the `music` folder in `StreamingAssets`.
+
+### `PlayerMovement`
+- `PlayerMovement.GravityMultiplier (float number)`
+- `PlayerMovement.LinkDelay (float number)`
+- `PlayerMovement.WalkMoveSpeed (float number)`
+- `PlayerMovement.RunMoveSpeed (float number)`
+- `PlayerMovement.StepTimeSeconds (float number)`
+- `PlayerMovement.HeadBobAmount (float number)`
