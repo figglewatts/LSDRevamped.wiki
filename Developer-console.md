@@ -40,3 +40,7 @@
 - `PlayerMovement.RunMoveSpeed (float number)`
 - `PlayerMovement.StepTimeSeconds (float number)`
 - `PlayerMovement.HeadBobAmount (float number)`
+
+### `Screenshotter`
+- `Screenshotter.TakeScreenshot`
+  - Takes a screenshot. Saves it to `AppData/Local/Figglewatts/LSDR/screenshots/`. You can also do this by pressing F9.
