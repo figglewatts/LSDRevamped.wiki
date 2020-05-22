@@ -26,3 +26,6 @@
 
 - `DreamSystem.SwitchTextures (int number)`
   - Applies the given texture set. Valid for numbers from 0 to 3.
+
+- `DreamSystem.LoadDream (string dreamPath)`
+  - Loads a given dream. The path to the dream is relative to the `levels` folder in `StreamingAssets`.
