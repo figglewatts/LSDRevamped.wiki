@@ -22,4 +22,7 @@
   - Lists how many environments this dream has.
 
 - `DreamSystem.ApplyDreamEnvironment (int number)`
-  - Applies the environment number to the dream.
+  - Applies the environment number to the dream. Use `ListDreamEnvironments` to get the range of values for number.
+
+- `DreamSystem.ApplyTextureSet (int number)`
+  - Applies the given texture set. Valid for numbers from 0 to 3.
